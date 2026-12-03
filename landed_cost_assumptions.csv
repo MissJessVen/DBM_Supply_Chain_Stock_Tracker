@@ -1,0 +1,7 @@
+sku,freight_insurance_pct,duty_pct,brokerage_port_pct,inland_pct,supplier_quote_usd
+LAPTOP,0.08,0.05,0.02,0.015,
+PRINTER,0.08,0.05,0.02,0.015,
+PROJ,0.08,0.05,0.02,0.015,
+TV,0.08,0.05,0.02,0.015,
+INK-BTL,0.08,0.05,0.02,0.015,
+TONER,0.08,0.05,0.02,0.015,

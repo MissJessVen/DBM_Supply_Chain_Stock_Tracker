@@ -1,0 +1,16 @@
+sku,stock_on_hand,note
+BOND-A4,30000,scenario
+BOND-LGL,1600,scenario
+INK-BTL,250,scenario
+TONER,85,scenario
+BALLPEN,100,scenario
+CORRTAPE,210,scenario
+FOLDER,260,scenario
+LAPTOP,460,scenario
+PRINTER,130,scenario
+PROJ,24,scenario
+TV,590,scenario
+MILK,490000,scenario
+RICE-IFR,430000,scenario
+POLO,3200,scenario
+TARP,230,scenario

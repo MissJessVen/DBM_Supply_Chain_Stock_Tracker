@@ -1,0 +1,10 @@
+[project]
+name = "stock-tracker"
+version = "1.0.0"
+description = "Stock and procurement tracker built on PhilGEPS DepEd procurement data"
+requires-python = ">=3.9"
+dependencies = ["pandas>=2.0", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
